@@ -49,7 +49,7 @@ The project uses the publicly available Data Professional Survey dataset. The so
 
 ## Files
 
-- `Data Professional Survey.pbix` — Power BI report file
+- `project 1-BI.pbix` — Power BI report file
 - `Data Professional Survey.xlsx` — source dataset
 
 ## Author
